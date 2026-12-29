@@ -1,4 +1,4 @@
-# Raffi Satamyan, research
+# Raffi Satamyan, artificial intelligence specialist
 
 Live page: https://raffisatamyan.github.io/
 
